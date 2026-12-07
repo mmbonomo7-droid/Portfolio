@@ -22,10 +22,6 @@ class Place{
     }
 
 }        
-        function flyTest() {
-            map.flyTo([41.316, -89.037], 13)
-        }
-        map.on("click", flyTest)
         const placeNames = ["Starved Rock State Park", "Midewin Tallgrass Prairie", "Des Plaines State Fish and Wildlife Area", "Goose Lake State Prairie"]
 
         //GPS coordinates found using gps-coordinates.net
@@ -57,7 +53,6 @@ function parkFly(lat, long){
     }
 
 function handleSelect(){
-    alert("hi");
     const flying = places[parkSelection.value]
     parkFly(flying.lat, flying.long);
 }
