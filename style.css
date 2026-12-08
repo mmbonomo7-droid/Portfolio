@@ -10,3 +10,7 @@ h2 {
 #map{
     object-fit: contain;
 }
+#tools{
+    background-color: #C7AB7A;
+    border-width: 5px;
+}
