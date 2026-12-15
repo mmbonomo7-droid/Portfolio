@@ -3,8 +3,11 @@ body {
 
 }
 
-h2 {
+h2, img, #leaflet {
     color: #502C1B;
+    border-width: 5px;
+    border-color: #502C1B;
+    border-radius: 2px;
 }
 
 #map{
@@ -13,4 +16,5 @@ h2 {
 #tools{
     background-color: #C7AB7A;
     border-width: 5px;
+    font-weight: bold;
 }
